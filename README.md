@@ -10,4 +10,4 @@
 ### Manual Inference
 ```python run.py examples/cap.png --output-dir output/  --model-save-format glb```
 
-### [Demo Video Link](https://youtube.com/shorts/iQoCBpZBxj0)
+### [Demo Video Link](https://youtu.be/OffKicl_H7M)
