@@ -1,0 +1,5 @@
+python 3.10
+cuda 
+pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+install requirements txt
+pip install onnxruntime-gpu
